@@ -1,0 +1,42 @@
+
+LINUX COMMANDS - DEVOPS TRAINING
+
+1. DIRECTORY NAVIGATION
+pwd                 Display the current directory
+ls                  List files and directories
+ls -la              Display all files with details
+cd                  Change directory
+cd ~                Go to the home directory
+
+2. FILE AND DIRECTORY MANAGEMENT
+mkdir directory     Create a directory
+mkdir -p path       Create nested directories
+touch file.txt      Create an empty file
+cat file.txt        Display file content
+cp source target    Copy files
+mv source target    Move or rename files
+rm file.txt         Remove a file
+
+3. FILE SEARCH
+find . -type f      Find all files
+find . -type d      Find all directories
+
+4. PERMISSIONS AND USERS
+whoami              Display the current username
+groups              Display user groups
+chmod +x script.sh  Make a script executable
+chmod 755 file      Set file permissions
+chmod 644 file      Set read/write permissions for owner
+chgrp group file    Change file group ownership
+sudo command        Execute a command with privileges
+
+5. BASH SCRIPTING
+#!/bin/bash         Define the Bash interpreter
+echo "message"      Display a message
+if [ condition ]   Execute a conditional statement
+mkdir -p directory Create a directory if necessary
+exit 1              Exit with an error status
+
+6. PROJECT EXECUTION
+./scripts/deploy.sh Execute the deployment script
+
