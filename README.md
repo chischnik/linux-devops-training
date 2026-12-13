@@ -23,21 +23,28 @@
 - User and group management
 - Group ownership with chgrp
 
-### TP3 - Bash Scripting
-- Variables and conditions
-- Directory existence checks
-- Automated directory creation
-- Error handling
-- Deployment script execution
+### TP3 - Linux Networking
+- Network interfaces and IP configuration
+- IPv4 and IPv6
+- DHCP and DNS
+- Default gateway and routing
+- Network connectivity testing
+- Netplan configuration and validation
+- SSH access and VirtualBox NAT port forwarding
+- Network troubleshooting
 
-## Deployment Script
+Course documentation:
+[TP03 - Linux Networking](docs/TP03-linux-networking/README.md)
 
-The `scripts/deploy.sh` script checks whether the project directory exists, creates a backup directory if necessary, and verifies its creation.
+### TP4 - Linux Process Management and Services
+- Process inspection and monitoring with ps, top and htop
+- Process identification with pgrep
+- Foreground and background process management
+- Signals and process termination
+- Job control with jobs, bg and fg
+- Service administration with systemctl
+- Log monitoring and analysis with journalctl
+- System health checks and troubleshooting
 
-## Execution
-
-```bash
-chmod +x scripts/deploy.sh
-./scripts/deploy.sh
-```
-
+Course documentation:
+[TP04 - Linux Process Management and Services](docs/TP04-linux-processes-services/README.md)
