@@ -1,0 +1,5 @@
+# Generated log files
+*.log
+
+# Generated backup archives
+backups/*.tar.gz
